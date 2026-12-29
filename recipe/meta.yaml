@@ -1,4 +1,4 @@
-{% set version = "1.8.3" %}
+{% set version = "1.10.0" %}
 
 package:
   name: libunwind
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/libunwind/libunwind/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 21b26bc75cd37b548d7952f2794cde711efa6c6151c4147cc3c52cfedbf11df4
+  sha256: 72c65fbf0126bb197eff5ff9ef5b9e298813f6db7c67048be4feef3c9a1725eb
 
 build:
-  number: 1
+  number: 0
   run_exports:
     # breaks backwards compatibility sometimes
     # https://abi-laboratory.pro/index.php?view=timeline&l=libunwind
